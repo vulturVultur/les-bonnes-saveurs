@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://les-bonnes-saveurs.ch/sitemap.xml
