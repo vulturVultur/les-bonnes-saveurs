@@ -476,7 +476,6 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
 <!-- LES MOTS -->
 <section class="mots reveal-src" id="mots">
   <picture><source media="(max-width:680px)" srcset="assets/img/specialites-m.jpg"><img class="mot-bg on" data-mot="specialites" src="assets/img/specialites.jpg" alt=""></picture>
-  <img class="mot-bg" data-mot="wagyu" src="assets/img/boeuf.jpg" srcset="assets/img/boeuf-m.jpg 900w, assets/img/boeuf.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="boeuf" src="assets/img/boeuf.jpg" srcset="assets/img/boeuf-m.jpg 900w, assets/img/boeuf.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="veau" src="assets/img/veau.jpg" srcset="assets/img/veau-m.jpg 900w, assets/img/veau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="agneau" src="assets/img/agneau.jpg" srcset="assets/img/agneau-m.jpg 900w, assets/img/agneau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
@@ -484,7 +483,6 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
   <div class="mots-in">
     <p class="sec-label micro">Au comptoir</p>
     <button class="mot-btn on" data-mot="specialites">Nos <em>spécialités</em></button>
-    <button class="mot-btn" data-mot="wagyu">WAGYU</button>
     <button class="mot-btn" data-mot="boeuf">BŒUF</button>
     <button class="mot-btn" data-mot="veau">VEAU</button>
     <button class="mot-btn" data-mot="agneau">AGNEAU</button>
@@ -751,7 +749,7 @@ var BANNIERE=[
 })();
 
 /* LES MOTS */
-var phrases={specialites:'Foie gras maison,<br>saucisson à la truffe noire.',wagyu:'Wagyu du Japon,<br>de Kagoshima.',boeuf:'Rib eye argentin,<br>à la coupe.',veau:'À la coupe,<br>au comptoir.',agneau:'À la coupe,<br>au comptoir.',maison:'Sauces et plats<br>faits maison.'};
+var phrases={specialites:'Foie gras maison,<br>saucisson à la truffe noire.',boeuf:'Rib eye argentin,<br>wagyu de Kagoshima.',veau:'À la coupe,<br>au comptoir.',agneau:'À la coupe,<br>au comptoir.',maison:'Sauces et plats<br>faits maison.'};
 var btns=document.querySelectorAll('.mot-btn'), ph=document.getElementById('motPhrase');
 var dernierMot=Date.now();
 function activer(k){
@@ -762,7 +760,7 @@ function activer(k){
 }
 /* sur téléphone et tablette, sans survol possible, les mots changent seuls,
    5 secondes pleines après chaque changement et après chaque arrivée à l'écran */
-var ordre=['specialites','wagyu','boeuf','veau','agneau','maison'], DELAI_MOTS=3000, motsSec=document.getElementById('mots');
+var ordre=['specialites','boeuf','veau','agneau','maison'], DELAI_MOTS=3000, motsSec=document.getElementById('mots');
 if(!matchMedia('(hover:hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
   setInterval(function(){
     var r=motsSec.getBoundingClientRect();
