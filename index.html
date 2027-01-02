@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Les Bonnes Saveurs · Boucherie fine à Montreux</title>
+<title>Boucherie à Montreux · Les Bonnes Saveurs, boucherie fine et traiteur</title>
 <link rel="icon" type="image/png" href="assets/logo/icone-64.png">
 <link rel="apple-touch-icon" href="assets/logo/icone-180.png">
 <meta name="theme-color" content="#3f382f">
@@ -11,7 +11,76 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Bonnes Saveurs">
-<meta name="description" content="Les Bonnes Saveurs, boucherie fine à Montreux, Place de la Paix. Qualité, fraîcheur et tradition.">
+<meta name="description" content="Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Bœuf, veau, agneau, foie gras maison, terrines et sandwichs généreux. 077 462 74 13.">
+<link rel="canonical" href="https://les-bonnes-saveurs.ch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:site_name" content="Les Bonnes Saveurs">
+<meta property="og:title" content="Les Bonnes Saveurs, boucherie fine et traiteur à Montreux">
+<meta property="og:description" content="Bœuf, veau, agneau, foie gras maison, terrines et sandwichs, au cœur de Minestrone, Place de la Paix.">
+<meta property="og:url" content="https://les-bonnes-saveurs.ch/">
+<meta property="og:image" content="https://les-bonnes-saveurs.ch/assets/img/facade.jpg">
+<!-- Fiche de la boucherie pour Google et les IA. Jamais de note ni d’avis ici (aggregateRating), Google le refuse pour un commerce qui parle de lui-même. -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ButcherShop",
+ "@id": "https://les-bonnes-saveurs.ch/#boucherie",
+ "name": "Les Bonnes Saveurs",
+ "legalName": "Les Bonnes Saveurs Sàrl",
+ "description": "Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Bœuf, veau, agneau, foie gras maison, terrines, charcuterie fine, plats cuisinés et sandwichs.",
+ "url": "https://les-bonnes-saveurs.ch/",
+ "logo": "https://les-bonnes-saveurs.ch/assets/logo/logo-m.png",
+ "image": [
+  "https://les-bonnes-saveurs.ch/assets/img/facade.jpg",
+  "https://les-bonnes-saveurs.ch/assets/img/antonio.jpg",
+  "https://les-bonnes-saveurs.ch/assets/img/specialites.jpg"
+ ],
+ "telephone": "+41 77 462 74 13",
+ "email": "boucherie@les-bonnes-saveurs.ch",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Place de la Paix",
+  "postalCode": "1820",
+  "addressLocality": "Montreux",
+  "addressRegion": "VD",
+  "addressCountry": "CH"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 46.4311516,
+  "longitude": 6.9105446
+ },
+ "hasMap": "https://www.google.com/maps/dir/?api=1&destination=46.4311516,6.9105446",
+ "containedInPlace": {
+  "@type": "Place",
+  "name": "Minestrone"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "19:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Saturday",
+   "opens": "09:00",
+   "closes": "18:00"
+  }
+ ],
+ "sameAs": [
+  "https://www.instagram.com/boucherie_les_bonnes_saveurs/"
+ ]
+}
+</script>
 <!-- Pour cacher les « i » avant la mise en ligne finale, enlever class="a-completer" sur la balise body. -->
 <style>
 @font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/polices/BodoniModa.woff2) format('woff2')}
@@ -159,6 +228,22 @@ header.solid{background:rgba(16,14,11,.86);backdrop-filter:blur(14px);-webkit-ba
 .final-infos .k{font-size:12px;letter-spacing:.22em;font-weight:500;text-transform:uppercase;color:#5a5348;flex:none}
 .final-infos .v{font-family:var(--serif);font-size:clamp(1.15rem,2.4vw,1.45rem);color:var(--encre);text-align:right}
 .final-infos a.v:hover{color:var(--brass-fonce)}
+
+
+/* ---------- LA BOUCHERIE, TEXTE ET QUESTIONS (lisible par Google et les IA) ---------- */
+.boucherie{background:var(--fond);color:var(--encre);padding:clamp(60px,10vh,110px) var(--marge) 0;text-align:center}
+.boucherie .micro{color:var(--label-fonce)}
+.boucherie h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.5vw,5rem);line-height:1;margin-top:2.6vh;font-optical-sizing:none;font-variation-settings:"opsz" 34}
+.boucherie h2 em{font-style:italic;color:var(--brass-fonce)}
+.boucherie-txt{max-width:640px;margin:3.6vh auto 0;font-size:clamp(1.02rem,1.5vw,1.14rem);line-height:1.75;color:var(--encre-doux)}
+.questions{max-width:640px;margin:5vh auto 0;text-align:left;border-top:1px solid var(--ligne-fonce)}
+.questions details{border-bottom:1px solid var(--ligne-fonce)}
+.questions summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 4px;min-height:44px;font-family:var(--serif);font-size:clamp(1.1rem,2.1vw,1.32rem);color:var(--encre);cursor:pointer}
+.questions summary::-webkit-details-marker{display:none}
+.questions summary::after{content:"+";flex:none;font-family:var(--sans);font-size:1.3rem;color:var(--brass-fonce);transition:transform .3s ease}
+.questions details[open] summary::after{transform:rotate(45deg)}
+.questions details p{padding:0 4px 20px;line-height:1.7;color:var(--encre-doux)}
+.questions a{color:var(--encre);text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:3px}
 
 /* ---------- PIED DE PAGE ---------- */
 footer{background:var(--fond);border-top:1px solid var(--or);color:var(--encre);padding:clamp(70px,10vh,110px) 0 0;text-align:center}
@@ -394,21 +479,6 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
   <img class="mot-bg" data-mot="veau" src="assets/img/veau.jpg" srcset="assets/img/veau-m.jpg 900w, assets/img/veau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="agneau" src="assets/img/agneau.jpg" srcset="assets/img/agneau-m.jpg 900w, assets/img/agneau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="maison" src="assets/img/maison.jpg" srcset="assets/img/maison-m.jpg 900w, assets/img/maison.jpg 1800w" sizes="100vw" alt="" loading="lazy">
-  <div class="info" style="top:96px;right:var(--marge)">
-    <button class="info-btn" aria-expanded="false" aria-label="Photos à faire, bœuf, veau et agneau">i</button>
-    <div class="info-bulle" role="dialog">
-      <button class="info-ferme" aria-label="Fermer">×</button>
-      <strong>2 · Bœuf, veau, agneau</strong>
-      <p>Il faut <b>3 photos</b>, une par viande. Elles s’affichent en grand derrière chaque mot.</p>
-      <h5>Les pièces</h5>
-      <ul><li>Bœuf, une entrecôte bien persillée</li><li>Veau, une côte ou un filet</li><li>Agneau, un carré</li></ul>
-      <h5>Comment</h5>
-      <ul><li>Chaque pièce sortie du plastique, seule, sur le marbre ou sur une planche en bois foncé</li><li>Téléphone couché, à l’horizontale</li><li>Vue d’en haut, à 45 degrés, à 40 cm, la pièce sur le côté droit de l’image car les mots sont à gauche</li><li>Les trois photos avec le même fond et la même lumière</li><li>Mode Photo, objectif 1x, sans flash</li></ul>
-      <h5>À éviter</h5>
-      <ul><li>Le plastique, les étiquettes, la vitrine, les reflets</li></ul>
-      <span class="envoi">Envoyer les originaux par AirDrop ou par mail, jamais par WhatsApp.</span>
-    </div>
-  </div>
   <div class="mots-in">
     <p class="sec-label micro">Au comptoir</p>
     <button class="mot-btn on" data-mot="specialites">Nos <em>spécialités</em></button>
@@ -487,44 +557,55 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
   </div>
 </section>
 
+<!-- LA BOUCHERIE : le texte que lisent Google et les IA. Chaque phrase doit rester vraie, rien d'inventé. -->
+<section class="boucherie reveal-src" id="boucherie">
+  <p class="micro">La boucherie</p>
+  <h2>Votre boucher <em>à&nbsp;Montreux.</em></h2>
+  <p class="boucherie-txt fade">Les Bonnes Saveurs est une boucherie fine et traiteur tenue par Antonio et sa famille, au cœur de Minestrone, Place de la Paix à Montreux. Au comptoir, du bœuf, du veau et de l’agneau, pour la table comme pour le gril, un foie gras maison, des terrines, de la charcuterie fine et des plats cuisinés. Et des sandwichs, très généreux d’après nos clients.</p>
+  <div class="questions fade">
+    <details>
+      <summary>Où se trouve la boucherie&nbsp;?</summary>
+      <p>Dans Minestrone, Place de la Paix, 1820 Montreux, à l’entrée du Forum. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.4311516,6.9105446" target="_blank" rel="noopener">Voir l’itinéraire</a>.</p>
+    </details>
+    <details>
+      <summary>Quels sont les horaires&nbsp;?</summary>
+      <p>Du lundi au vendredi de 9 h à 19 h, le samedi de 9 h à 18 h. Fermé le dimanche.</p>
+    </details>
+    <details>
+      <summary>Vendez-vous des sandwichs&nbsp;?</summary>
+      <p>Oui. Pour savoir lesquels sont au comptoir aujourd’hui, appelez le <a href="tel:+41774627413">077 462 74 13</a>.</p>
+    </details>
+    <details>
+      <summary>Puis-je réserver de la viande pour une grillade ou un repas&nbsp;?</summary>
+      <p>Appelez Antonio au <a href="tel:+41774627413">077 462 74 13</a> ou écrivez à <a href="mailto:boucherie@les-bonnes-saveurs.ch">boucherie@les-bonnes-saveurs.ch</a>. Il vous dira ce qui est possible et quand passer.</p>
+    </details>
+  </div>
+</section>
+
 <!-- FINAL -->
 <section class="final reveal-src" id="venez">
   <p class="micro">Place de la Paix · Montreux</p>
   <h2><span class="rv"><span>Venez</span></span><span class="rv"><span><em>goûter.</em></span></span></h2>
   <figure class="facade fade">
-    <img src="assets/img/facade.jpg" srcset="assets/img/facade-m.jpg 900w, assets/img/facade.jpg 1800w" sizes="(max-width:1100px) 90vw, 1100px" alt="L’entrée de Minestrone, où se trouve la boucherie" style="object-position:left 35%" loading="lazy">
-    <div class="info" style="top:18px;right:18px">
-      <button class="info-btn" aria-expanded="false" aria-label="Photos à faire, la façade">i</button>
-      <div class="info-bulle" role="dialog">
-        <button class="info-ferme" aria-label="Fermer">×</button>
-        <strong>5 · La façade</strong>
-        <p>Pour l’instant, une image tirée du sketch, l’enseigne y est coupée. Pour mieux, il faut <b>3 photos</b> de l’extérieur.</p>
-        <h5>Photo A, la devanture</h5>
-        <ul><li>Toute la devanture, bien de face et droite, à 5 à 8 mètres</li><li>Téléphone couché, à l’horizontale, tenu bien droit (activer la grille dans Réglages, Appareil photo)</li></ul>
-        <h5>Photo B, l’enseigne</h5>
-        <ul><li>Le nom de la boutique seul, de plus près</li></ul>
-        <h5>Photo C, l’arrivée</h5>
-        <ul><li>L’entrée vue depuis la Place de la Paix, comme un client qui arrive</li></ul>
-        <h5>Quand</h5>
-        <ul><li>En fin d’après‑midi, vers 16 h 30 en hiver, intérieur allumé et ciel encore bleu</li><li>Idéalement une fois les décorations de Noël enlevées</li></ul>
-        <h5>À éviter</h5>
-        <ul><li>Passants reconnaissables, voitures devant, contre‑jour, zoom</li></ul>
-        <span class="envoi">Envoyer les originaux par AirDrop ou par mail, jamais par WhatsApp.</span>
-      </div>
-    </div>
+    <img src="assets/img/facade.jpg" width="768" height="1024" alt="L’enseigne de la boucherie Les Bonnes Saveurs, boucherie fine et traiteur, à Montreux" style="object-position:center 27%" loading="lazy">
     <figcaption>Au cœur de Minestrone, à l’entrée du Forum.</figcaption>
   </figure>
 
   <div class="sandwich fade">
     <div class="avis-clients">
       <p class="micro avis-titre">Ils en parlent</p>
-      <div class="avis-liste" id="avisListe"></div>
+      <div class="avis-liste" id="avisListe">
+        <figure class="avis-carte"><span class="etoiles" aria-label="5 sur 5">★★★★★<span style="width:100%">★★★★★</span></span><blockquote>« Sandwichs monstrueux ! Je recommande vivement, grande qualité des ingrédients et très généreux pour un prix tout à fait correct. »</blockquote><cite>Burak Ozkaya · 2026</cite></figure>
+        <figure class="avis-carte"><span class="etoiles" aria-label="5 sur 5">★★★★★<span style="width:100%">★★★★★</span></span><blockquote>« Les sandwichs sont très bons et très généreux ! »</blockquote><cite>Melissa S. · 2026</cite></figure>
+        <figure class="avis-carte"><span class="etoiles" aria-label="5 sur 5">★★★★★<span style="width:100%">★★★★★</span></span><blockquote>« Une première sandwich au poulet délicieux que je me lèverai la nuit et prix très correcte. Je reviendrai sans hésiter »</blockquote><cite>Linda R · 2026</cite></figure>
+        <figure class="avis-carte"><span class="etoiles" aria-label="5 sur 5">★★★★★<span style="width:100%">★★★★★</span></span><blockquote>« Très bonnes viandes et autres plats cuisinés, foie gras maison excellent, n'hésitez pas à rentrer dans cette petite échoppe regorgeant de produits raffinés. »</blockquote><cite>Martin Donnet · 2026</cite></figure>
+        <figure class="avis-carte"><span class="etoiles" aria-label="5 sur 5">★★★★★<span style="width:100%">★★★★★</span></span><blockquote>« … Un grand bravo à Antonio et à son épouse, qui veillent avec soin à la qualité de cette épicerie. Mais ce qui fait toute la différence, c’est l’accueil chaleureux et familial. … »</blockquote><cite>Karina Alves demetino · 2026</cite></figure>
+      </div>
       <p class="avis-source"><a href="https://www.google.com/maps/place/MINESTRONE/data=!4m8!3m7!1s0x478e9b0315d250c5:0x836ddcdbfcec975f!8m2!3d46.4311516!4d6.9105446!9m1!1b1!16s%2Fg%2F11gbz17nlp" target="_blank" rel="noopener">Avis Google laissés sur la fiche de Minestrone, où se trouve la boucherie ↗</a></p>
     </div>
   </div>
 </section>
 
-<button class="compteur" id="compteur" aria-label="Aller au prochain point à compléter"><b id="compteurN">6</b><span>points à compléter</span></button>
 
 <!-- PIED DE PAGE -->
 <footer>
@@ -743,33 +824,19 @@ addEventListener('resize',function(){ var o=document.querySelector('.info.ouvert
 
 /* compteur : emmène au prochain « i » et l'ouvre */
 var cpt=document.getElementById('compteur'), suivant=0;
-document.getElementById('compteurN').textContent=infos.length;
-cpt.addEventListener('click',function(e){
+if(cpt){ document.getElementById('compteurN').textContent=infos.length; }
+if(cpt) cpt.addEventListener('click',function(e){
   e.stopPropagation();
   var info=infos[suivant % infos.length]; suivant++;
   info.scrollIntoView({behavior: calme ? 'auto' : 'smooth', block:'center'});
   setTimeout(function(){ ouvrir(info); }, calme ? 0 : 650);
 });
 
-/* AVIS SUR LE SANDWICH : recopiés mot pour mot depuis Google, jamais réécrits.
-   Une ligne par avis : {texte:'…', auteur:'Prénom N.', note:5, date:'mois année'} */
-var AVIS=[
-  {texte:'Sandwichs monstrueux ! Je recommande vivement, grande qualité des ingrédients et très généreux pour un prix tout à fait correct.', auteur:'Burak Ozkaya', note:5, date:'2026'},
-  {texte:'Les sandwichs sont très bons et très généreux !', auteur:'Melissa S.', note:5, date:'2026'},
-  {texte:'Une première sandwich au poulet délicieux que je me lèverai la nuit et prix très correcte. Je reviendrai sans hésiter', auteur:'Linda R', note:5, date:'2026'},
-  {texte:'Très bonnes viandes et autres plats cuisinés, foie gras maison excellent, n\'hésitez pas à rentrer dans cette petite échoppe regorgeant de produits raffinés.', auteur:'Martin Donnet', note:5, date:'2026'},
-  {texte:'… Un grand bravo à Antonio et à son épouse, qui veillent avec soin à la qualité de cette épicerie. Mais ce qui fait toute la différence, c’est l’accueil chaleureux et familial. …', auteur:'Karina Alves demetino', note:5, date:'2026'}
-];
-// recopiés mot pour mot le 31.12.2026 depuis la fiche Google de Minestrone, « … » marque un passage coupé
+/* AVIS : recopiés mot pour mot depuis la fiche Google de Minestrone le 31.12.2026, écrits directement dans la page
+   (liste id="avisListe") pour que Google et les IA les lisent. Jamais réécrits, « … » marque un passage coupé. */
 (function(){
-  var liste=document.getElementById('avisListe'); if(!liste || !AVIS.length) return;
-  function esc(t){ var d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
-  AVIS.forEach(function(a){
-    var c=document.createElement('figure'); c.className='avis-carte';
-    var pct=Math.max(0,Math.min(100,(a.note||5)*20));
-    c.innerHTML='<span class="etoiles" aria-label="'+(a.note||5)+' sur 5">★★★★★<span style="width:'+pct+'%">★★★★★</span></span><blockquote>« '+esc(a.texte)+' »</blockquote><cite>'+esc(a.auteur)+(a.date?' · '+esc(a.date):'')+'</cite>';
-    liste.appendChild(c);
-  });
+  var liste=document.getElementById('avisListe'); if(!liste) return;
+  var AVIS=liste.querySelectorAll('.avis-carte');
   if(AVIS.length>1){
     var pts=document.createElement('div'); pts.className='avis-points';
     AVIS.forEach(function(_,k){ var b=document.createElement('button'); b.setAttribute('aria-label','Avis '+(k+1)); if(!k) b.className='on'; b.onclick=function(){ liste.scrollTo({left:k*liste.clientWidth,behavior:'smooth'}); }; pts.appendChild(b); });
