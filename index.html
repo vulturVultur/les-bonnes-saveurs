@@ -11,13 +11,13 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Bonnes Saveurs">
-<meta name="description" content="Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Bœuf, veau, agneau, foie gras maison, terrines et sandwichs généreux. 077 462 74 13.">
+<meta name="description" content="Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Wagyu de Kagoshima, bœuf, veau, agneau, foie gras maison, terrines et sandwichs généreux. 077 462 74 13.">
 <link rel="canonical" href="https://les-bonnes-saveurs.ch/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CH">
 <meta property="og:site_name" content="Les Bonnes Saveurs">
 <meta property="og:title" content="Les Bonnes Saveurs, boucherie fine et traiteur à Montreux">
-<meta property="og:description" content="Bœuf, veau, agneau, foie gras maison, terrines et sandwichs, au cœur de Minestrone, Place de la Paix.">
+<meta property="og:description" content="Wagyu de Kagoshima, bœuf, veau, agneau, foie gras maison, terrines et sandwichs, au cœur de Minestrone, Place de la Paix.">
 <meta property="og:url" content="https://les-bonnes-saveurs.ch/">
 <meta property="og:image" content="https://les-bonnes-saveurs.ch/assets/img/facade.jpg">
 <!-- Fiche de la boucherie pour Google et les IA. Jamais de note ni d’avis ici (aggregateRating), Google le refuse pour un commerce qui parle de lui-même. -->
@@ -28,7 +28,7 @@
  "@id": "https://les-bonnes-saveurs.ch/#boucherie",
  "name": "Les Bonnes Saveurs",
  "legalName": "Les Bonnes Saveurs Sàrl",
- "description": "Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Bœuf, veau, agneau, foie gras maison, terrines, charcuterie fine, plats cuisinés et sandwichs.",
+ "description": "Boucherie fine et traiteur à Montreux, dans Minestrone, Place de la Paix. Wagyu du Japon (Kagoshima), rib eye argentin, bœuf, veau, agneau, foie gras maison, terrines, charcuterie fine, plats cuisinés et sandwichs.",
  "url": "https://les-bonnes-saveurs.ch/",
  "logo": "https://les-bonnes-saveurs.ch/assets/logo/logo-m.png",
  "image": [
@@ -236,6 +236,7 @@ header.solid{background:rgba(16,14,11,.86);backdrop-filter:blur(14px);-webkit-ba
 .boucherie h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.5vw,5rem);line-height:1;margin-top:2.6vh;font-optical-sizing:none;font-variation-settings:"opsz" 34}
 .boucherie h2 em{font-style:italic;color:var(--brass-fonce)}
 .boucherie-txt{max-width:640px;margin:3.6vh auto 0;font-size:clamp(1.02rem,1.5vw,1.14rem);line-height:1.75;color:var(--encre-doux)}
+.boucherie-txt strong{font-weight:500;color:var(--encre)}
 .questions{max-width:640px;margin:5vh auto 0;text-align:left;border-top:1px solid var(--ligne-fonce)}
 .questions details{border-bottom:1px solid var(--ligne-fonce)}
 .questions summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 4px;min-height:44px;font-family:var(--serif);font-size:clamp(1.1rem,2.1vw,1.32rem);color:var(--encre);cursor:pointer}
@@ -475,6 +476,7 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
 <!-- LES MOTS -->
 <section class="mots reveal-src" id="mots">
   <picture><source media="(max-width:680px)" srcset="assets/img/specialites-m.jpg"><img class="mot-bg on" data-mot="specialites" src="assets/img/specialites.jpg" alt=""></picture>
+  <img class="mot-bg" data-mot="wagyu" src="assets/img/boeuf.jpg" srcset="assets/img/boeuf-m.jpg 900w, assets/img/boeuf.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="boeuf" src="assets/img/boeuf.jpg" srcset="assets/img/boeuf-m.jpg 900w, assets/img/boeuf.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="veau" src="assets/img/veau.jpg" srcset="assets/img/veau-m.jpg 900w, assets/img/veau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
   <img class="mot-bg" data-mot="agneau" src="assets/img/agneau.jpg" srcset="assets/img/agneau-m.jpg 900w, assets/img/agneau.jpg 1800w" sizes="100vw" alt="" loading="lazy">
@@ -482,6 +484,7 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
   <div class="mots-in">
     <p class="sec-label micro">Au comptoir</p>
     <button class="mot-btn on" data-mot="specialites">Nos <em>spécialités</em></button>
+    <button class="mot-btn" data-mot="wagyu">WAGYU</button>
     <button class="mot-btn" data-mot="boeuf">BŒUF</button>
     <button class="mot-btn" data-mot="veau">VEAU</button>
     <button class="mot-btn" data-mot="agneau">AGNEAU</button>
@@ -561,8 +564,12 @@ footer h4{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var
 <section class="boucherie reveal-src" id="boucherie">
   <p class="micro">La boucherie</p>
   <h2>Votre boucher <em>à&nbsp;Montreux.</em></h2>
-  <p class="boucherie-txt fade">Les Bonnes Saveurs est une boucherie fine et traiteur tenue par Antonio et sa famille, au cœur de Minestrone, Place de la Paix à Montreux. Au comptoir, du bœuf, du veau et de l’agneau, pour la table comme pour le gril, un foie gras maison, des terrines, de la charcuterie fine et des plats cuisinés. Et des sandwichs, très généreux d’après nos clients.</p>
+  <p class="boucherie-txt fade">Les Bonnes Saveurs est une boucherie fine et traiteur tenue par Antonio et son équipe, au cœur de Minestrone, Place de la Paix à Montreux. Au comptoir, du <strong>wagyu du Japon, de Kagoshima</strong>, du rib eye argentin, du bœuf, du veau et de l’agneau, pour la table comme pour le gril, un foie gras maison, des terrines, de la charcuterie fine et des plats cuisinés. Et des sandwichs, très généreux d’après nos clients.</p>
   <div class="questions fade">
+    <details>
+      <summary>Avez-vous du wagyu&nbsp;?</summary>
+      <p>Oui, du wagyu du Japon, de Kagoshima, au comptoir. Pour réserver une pièce ou savoir ce qu’il y a en ce moment, appelez Antonio au <a href="tel:+41774627413">077 462 74 13</a>.</p>
+    </details>
     <details>
       <summary>Où se trouve la boucherie&nbsp;?</summary>
       <p>Dans Minestrone, Place de la Paix, 1820 Montreux, à l’entrée du Forum. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.4311516,6.9105446" target="_blank" rel="noopener">Voir l’itinéraire</a>.</p>
@@ -744,7 +751,7 @@ var BANNIERE=[
 })();
 
 /* LES MOTS */
-var phrases={specialites:'Foie gras maison,<br>saucisson à la truffe noire.',boeuf:'Rib eye argentin,<br>wagyu de Kagoshima.',veau:'À la coupe,<br>au comptoir.',agneau:'À la coupe,<br>au comptoir.',maison:'Sauces et plats<br>faits maison.'};
+var phrases={specialites:'Foie gras maison,<br>saucisson à la truffe noire.',wagyu:'Wagyu du Japon,<br>de Kagoshima.',boeuf:'Rib eye argentin,<br>à la coupe.',veau:'À la coupe,<br>au comptoir.',agneau:'À la coupe,<br>au comptoir.',maison:'Sauces et plats<br>faits maison.'};
 var btns=document.querySelectorAll('.mot-btn'), ph=document.getElementById('motPhrase');
 var dernierMot=Date.now();
 function activer(k){
@@ -755,7 +762,7 @@ function activer(k){
 }
 /* sur téléphone et tablette, sans survol possible, les mots changent seuls,
    5 secondes pleines après chaque changement et après chaque arrivée à l'écran */
-var ordre=['specialites','boeuf','veau','agneau','maison'], DELAI_MOTS=3000, motsSec=document.getElementById('mots');
+var ordre=['specialites','wagyu','boeuf','veau','agneau','maison'], DELAI_MOTS=3000, motsSec=document.getElementById('mots');
 if(!matchMedia('(hover:hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
   setInterval(function(){
     var r=motsSec.getBoundingClientRect();
